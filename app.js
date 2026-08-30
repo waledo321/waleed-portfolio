@@ -212,7 +212,7 @@ function render() {
   document.getElementById("featured").innerHTML = featured
     .map((p) => {
       const c = p[lang];
-      return `<article class="feat">
+      return `<article class="feat reveal">
         <div class="feat-no">${c.no}</div>
         <div>
           <p class="cat">${c.role}</p>
@@ -241,7 +241,7 @@ function render() {
   document.getElementById("grid").innerHTML = shown
     .map((p) => {
       const c = p[lang];
-      return `<article class="card">
+      return `<article class="card reveal">
         <div class="cat">${c.role}</div>
         <h3>${c.title}</h3>
         <p>${c.blurb}</p>
@@ -253,7 +253,7 @@ function render() {
 
   document.getElementById("timeline").innerHTML = EXPERIENCE.map((e) => {
     const c = e[lang];
-    return `<li>
+    return `<li class="reveal">
       <div class="when">${c.when}</div>
       <div>
         <h3>${c.title}</h3>
@@ -264,9 +264,45 @@ function render() {
 
   document.getElementById("skillsGrid").innerHTML = SKILLS.map((s) => {
     const c = s[lang];
-    return `<article class="skill"><h3>${c.t}</h3><p>${c.d}</p></article>`;
+    return `<article class="skill reveal"><h3>${c.t}</h3><p>${c.d}</p></article>`;
   }).join("");
+  observeReveal();
 }
+
+const revealIo = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("in");
+      revealIo.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+
+function observeReveal() {
+  document.querySelectorAll(".reveal:not(.in)").forEach((el) => revealIo.observe(el));
+}
+
+const navMap = [
+  ["#about", "about"],
+  ["#work", "work"],
+  ["#projects", "projects"],
+  ["#experience", "experience"],
+  ["#contact", "contact"],
+];
+
+function updateActiveNav() {
+  const y = window.scrollY + 120;
+  let current = "";
+  navMap.forEach(([href, id]) => {
+    const el = document.getElementById(id);
+    if (el && el.offsetTop <= y) current = href;
+  });
+  document.querySelectorAll(".nav-links a").forEach((a) => {
+    a.classList.toggle("active", a.getAttribute("href") === current);
+  });
+}
+
+window.addEventListener("scroll", updateActiveNav, { passive: true });
 
 document.getElementById("langBtn").addEventListener("click", () => {
   lang = lang === "en" ? "ar" : "en";
@@ -282,3 +318,4 @@ document.getElementById("filters").addEventListener("click", (ev) => {
 });
 
 applyI18n();
+updateActiveNav();
