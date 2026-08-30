@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Waleed Alselek — Portfolio</title>
+  <meta name="description" content="Portfolio of Mohammad Waleed Alselek — Mobile & Backend Developer. Selected products, leadership, and shipped applications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#top">WA</a>
+    <nav class="nav-links">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#work" data-i18n="nav_work">Featured</a>
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#experience" data-i18n="nav_exp">Experience</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-end">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">AR</button>
+      <a class="nav-cta" href="#contact" data-i18n="nav_hire">Let's talk</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow" data-i18n="hero_eye">Mobile & Backend Developer · Damascus / Remote</p>
+      <h1>
+        <span class="serif" data-i18n="hero_name">Mohammad Waleed Alselek</span>
+        <span class="hero-line" data-i18n="hero_line">I ship products people actually use — mobile, backend, and the quiet work in between.</span>
+      </h1>
+      <p class="lede" data-i18n="hero_lede">4+ years building store-published apps, leading teams, and taking systems from requirement to release. Manual QA is part of the craft, not an afterthought.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#projects" data-i18n="cta_work">See the work</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mohammad_waleed-alselek" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="mailto:blood.alslek@gmail.com">blood.alslek@gmail.com</a>
+      </div>
+      <dl class="stats">
+        <div><dt>20+</dt><dd data-i18n="stat_apps">Shipped apps & tools</dd></div>
+        <div><dt>4+</dt><dd data-i18n="stat_years">Years building</dd></div>
+        <div><dt>2</dt><dd data-i18n="stat_stores">App stores</dd></div>
+        <div><dt>3</dt><dd data-i18n="stat_teams">Teams led</dd></div>
+      </dl>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="kicker" data-i18n="about_kicker">01 — About</p>
+        <h2 class="serif" data-i18n="about_title">A builder who stays until the product is real.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p data-i18n="about_p1">I work as a mobile developer and a backend developer. The interesting part is the join: interfaces that feel calm, APIs that stay honest, and releases that survive real users.</p>
+          <p data-i18n="about_p2">I have published applications on Google Play and the App Store, led delivery at W.erver and Jebly, and built my graduation platform Baladeyate — citizens, field inspectors, and staff in one digital workflow.</p>
+          <p data-i18n="about_p3">I also work with computer vision, retrieval-based AI, and leadership: requirements, reviews, Agile planning, and client communication. Arabic excellent. English good.</p>
+        </div>
+        <aside class="about-card">
+          <h3 data-i18n="about_now">Currently</h3>
+          <ul>
+            <li data-i18n="about_now1">Founder & Team Leader — W.erver</li>
+            <li data-i18n="about_now2">B.Eng. Computer Engineering — Damascus University, 2026</li>
+            <li data-i18n="about_now3">Open to product, mobile, and backend roles</li>
+          </ul>
+          <a class="text-link" href="mailto:blood.alslek@gmail.com">+963 988 726 822</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <p class="kicker" data-i18n="feat_kicker">02 — Featured</p>
+        <h2 class="serif" data-i18n="feat_title">The pieces that define the practice.</h2>
+      </div>
+      <div class="featured" id="featured"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head">
+        <p class="kicker" data-i18n="proj_kicker">03 — Selected work</p>
+        <h2 class="serif" data-i18n="proj_title">Every project, in one room.</h2>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="project-grid" id="grid"></div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-head">
+        <p class="kicker" data-i18n="exp_kicker">04 — Experience</p>
+        <h2 class="serif" data-i18n="exp_title">How the work actually happened.</h2>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head">
+        <p class="kicker" data-i18n="sk_kicker">05 — Capabilities</p>
+        <h2 class="serif" data-i18n="sk_title">What I bring into a team.</h2>
+      </div>
+      <div class="skill-grid" id="skillsGrid"></div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="kicker" data-i18n="ct_kicker">06 — Contact</p>
+      <h2 class="serif contact-title" data-i18n="ct_title">If the work should exist, let's build it.</h2>
+      <p class="lede" data-i18n="ct_lede">Available for full-time, contract, and product partnerships. I reply in Arabic or English.</p>
+      <div class="contact-row">
+        <a class="contact-pill" href="mailto:blood.alslek@gmail.com">blood.alslek@gmail.com</a>
+        <a class="contact-pill" href="tel:+963988726822">+963 988 726 822</a>
+        <a class="contact-pill" href="https://www.linkedin.com/in/mohammad_waleed-alselek" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="contact-pill" href="https://github.com/waledo321" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© 2026 Mohammad Waleed Alselek</span>
+    <span data-i18n="foot">Designed as a living record of shipped work.</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
