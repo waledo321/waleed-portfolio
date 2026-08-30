@@ -29,7 +29,7 @@ const I18N = {
     nav_about: "نبذة", nav_work: "أعمال مميزة", nav_projects: "المشاريع", nav_exp: "الخبرة",
     nav_contact: "تواصل", nav_hire: "راسلني",
     hero_eye: "مطور موبايل وباكند · دمشق / عن بعد",
-    hero_name: "محمد وليد السليك",
+    hero_name: "محمد وليد السلق",
     hero_line: "أبني تطبيقات موبايل وأنظمة خلفية، وأتابعها حتى تصل للمستخدم.",
     hero_lede: "أكثر من أربع سنوات في تطوير تطبيقات نُشرت على المتاجر، وقيادة فرق، والعمل من جمع المتطلبات حتى الإطلاق. الاختبار اليدوي جزء من عملي، وليس خطوة أخيرة.",
     cta_work: "شاهد الأعمال",
@@ -193,7 +193,7 @@ function applyI18n() {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.title = lang === "ar"
-    ? "محمد وليد السليك — معرض أعمال"
+    ? "محمد وليد السلق — معرض أعمال"
     : "Mohammad Waleed Alselek — Portfolio";
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     el.textContent = t(el.dataset.i18n);
