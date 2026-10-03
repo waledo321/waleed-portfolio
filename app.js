@@ -2,7 +2,7 @@ const I18N = {
   en: {
     nav_about: "About", nav_work: "Featured", nav_projects: "Projects", nav_exp: "Experience",
     nav_contact: "Contact", nav_hire: "Get in touch",
-    hero_eye: "Mobile & Backend Developer · Damascus / Remote",
+    hero_eye: "Full-Stack Developer · Damascus / Remote",
     hero_name: "Mohammad Waleed Alselek",
     hero_line: "I build mobile apps, backends, and the work that gets them into people’s hands.",
     hero_lede: "More than four years shipping apps to the stores, leading teams, and taking a product from requirements to release. Manual testing is part of how I work, not a last-minute step.",
@@ -10,12 +10,12 @@ const I18N = {
     stat_apps: "Shipped apps & tools", stat_years: "Years of experience", stat_stores: "App stores", stat_teams: "Teams led",
     about_kicker: "01 — About", about_title: "I stay with a product until it is out and working.",
     about_p1: "I work as a mobile developer and a backend developer. What I care about is the link between the two: a clear interface, a stable API, and a release that holds up with real users.",
-    about_p2: "I have published apps on Google Play and the App Store, led delivery at W.erver and Jebly, and built my graduation platform Baladeyate — citizens, field inspectors, and staff in one workflow.",
+    about_p2: "I now work as a full-stack developer at SanaYad Tech. I have published apps on Google Play and the App Store, led delivery at W.erver and Jebly, and built my graduation platform Baladeyate — citizens, field inspectors, and staff in one workflow.",
     about_p3: "I also work with computer vision and document-based AI, and with the delivery side: requirements, code review, Agile planning, and talking to the client. Arabic is excellent. English is good.",
     about_now: "Currently",
-    about_now1: "Founder & Team Leader — W.erver",
+    about_now1: "Full-Stack Developer — SanaYad Tech",
     about_now2: "B.Eng. Computer Engineering — Damascus University, 2026",
-    about_now3: "Open to product, mobile, and backend roles",
+    about_now3: "Open to full-stack, product, and delivery roles",
     feat_kicker: "02 — Featured", feat_title: "A few projects that show how I work.",
     proj_kicker: "03 — Selected work", proj_title: "The rest of the work, in one place.",
     exp_kicker: "04 — Experience", exp_title: "Where I worked and what I did.",
@@ -28,7 +28,7 @@ const I18N = {
   ar: {
     nav_about: "نبذة", nav_work: "أعمال مميزة", nav_projects: "المشاريع", nav_exp: "الخبرة",
     nav_contact: "تواصل", nav_hire: "راسلني",
-    hero_eye: "مطور موبايل وباكند · دمشق / عن بعد",
+    hero_eye: "مطور فول ستاك · دمشق / عن بعد",
     hero_name: "محمد وليد السلق",
     hero_line: "أبني تطبيقات موبايل وأنظمة خلفية، وأتابعها حتى تصل للمستخدم.",
     hero_lede: "أكثر من أربع سنوات في تطوير تطبيقات نُشرت على المتاجر، وقيادة فرق، والعمل من جمع المتطلبات حتى الإطلاق. الاختبار اليدوي جزء من عملي، وليس خطوة أخيرة.",
@@ -36,12 +36,12 @@ const I18N = {
     stat_apps: "تطبيقات وأدوات أُطلقت", stat_years: "سنوات خبرة", stat_stores: "متاجر تطبيقات", stat_teams: "فرق قدتها",
     about_kicker: "01 — نبذة", about_title: "أبقى مع المنتج حتى يصدر ويعمل.",
     about_p1: "أعمل كمطور موبايل وكمطور باكند. ما يهمني هو الربط بين الاثنين: واجهة واضحة، واجهة برمجية ثابتة، وإصدار يتحمل استخدام حقيقي.",
-    about_p2: "نشرت تطبيقات على Google Play وApp Store، وقدت فرق التسليم في W.erver وJebly، وبنيت مشروع تخرجي «بلديتي»: منصة تجمع المواطن والمندوب الميداني وموظف البلدية في مسار واحد.",
+    about_p2: "أعمل حالياً مطور فول ستاك في SanaYad Tech. نشرت تطبيقات على Google Play وApp Store، وقدت فرق التسليم في W.erver وJebly، وبنيت مشروع تخرجي «بلديتي»: منصة تجمع المواطن والمندوب الميداني وموظف البلدية في مسار واحد.",
     about_p3: "أعمل أيضاً على الرؤية الحاسوبية والذكاء الاصطناعي المعتمد على الوثائق، وعلى الجانب الإداري: جمع المتطلبات، مراجعة الكود، التخطيط بأجايل، والتواصل مع العميل. عربيتي ممتازة، وإنجليزيتي جيدة.",
     about_now: "حالياً",
-    about_now1: "مؤسس وقائد فريق — W.erver",
+    about_now1: "مطور فول ستاك — SanaYad Tech",
     about_now2: "هندسة حاسوب — جامعة دمشق، 2026",
-    about_now3: "أبحث عن فرص في الموبايل أو الباكند أو المنتج",
+    about_now3: "أبحث عن فرص فول ستاك وتطوير المنتجات",
     feat_kicker: "02 — أعمال مميزة", feat_title: "مشاريع توضّح طريقة عملي.",
     proj_kicker: "03 — مشاريع مختارة", proj_title: "باقي الأعمال في مكان واحد.",
     exp_kicker: "04 — الخبرة", exp_title: "أين عملت وماذا فعلت.",
@@ -148,12 +148,16 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
-    en: { when: "10/2024 — Present", title: "Founder & Team Leader — W.erver", items: ["Led a mobile team through the full lifecycle of four applications.", "Mentored developers, ran Agile + Jira, and kept delivery on track.", "Owned architecture, code reviews, and client communication from brief to launch."] },
-    ar: { when: "10/2024 — الآن", title: "مؤسس وقائد فريق — W.erver", items: ["قدت فريق موبايل في دورة حياة أربعة تطبيقات كاملة.", "درّبت المطوّرين وأدرت الشغل بأجايل وJira.", "مسؤول عن المعمارية ومراجعة الكود والتواصل مع العميل من البداية حتى الإطلاق."] },
+    en: { when: "09/2026 — Present", title: "Full-Stack Developer — SanaYad Tech", items: ["Develop and maintain full-stack business applications across backend, frontend, APIs, databases, and system architecture.", "Build backend services and REST APIs with Node.js and Express.js, Vanilla JavaScript, and SQLite in a modular monolith.", "Improve operational workflows for task assignment, dispatching, scheduling, deliveries, and staff management.", "Work with Next.js, React, TypeScript, PostgreSQL, authentication, RBAC, and Row-Level Security.", "Contribute to WhatsApp Business Platform integrations, including Meta APIs, webhooks, and customer onboarding."] },
+    ar: { when: "09/2026 — الآن", title: "مطور فول ستاك — SanaYad Tech", items: ["أطور وأصون تطبيقات أعمال كاملة: باكند وواجهة وواجهات برمجية وقواعد بيانات ومعمارية النظام.", "أبني خدمات خلفية وواجهات REST بـ Node.js وExpress.js وجافاسكربت وSQLite ضمن معمارية modular monolith.", "أحسّن مسارات العمل: توزيع مهام، إرسال، جدولة، توصيل، وإدارة موظفين.", "أعمل على Next.js وReact وTypeScript وPostgreSQL والمصادقة وRBAC وRow-Level Security.", "أساهم في ربط WhatsApp Business: واجهات Meta والويب هوك واستقبال العملاء."] },
   },
   {
     en: { when: "05/2026 — 08/2026", title: "Team Leader — Jebly", items: ["Organized tasks across the software team and kept the schedule real.", "Coordinated developers and designers.", "Supervised development, wrote code, and reviewed it."] },
     ar: { when: "05/2026 — 08/2026", title: "قائد فريق — Jebly", items: ["نظّمت المهام بين أعضاء الفريق وأبقيت الجدول واقعي.", "نسّقت بين المطوّرين والمصممين.", "أشرفت على التطوير، كتبت كود، وراجعت الأكواد."] },
+  },
+  {
+    en: { when: "10/2024 — 02/2026", title: "Founder & Team Leader — W.erver", items: ["Led a mobile team through the full lifecycle of four applications.", "Mentored developers, ran Agile + Jira, and kept delivery on track.", "Owned architecture, code reviews, and client communication from brief to launch."] },
+    ar: { when: "10/2024 — 02/2026", title: "مؤسس وقائد فريق — W.erver", items: ["قدت فريق موبايل في دورة حياة أربعة تطبيقات كاملة.", "درّبت المطوّرين وأدرت الشغل بأجايل وJira.", "مسؤول عن المعمارية ومراجعة الكود والتواصل مع العميل من البداية حتى الإطلاق."] },
   },
   {
     en: { when: "06/2023 — 09/2024", title: "Mobile Developer — Holool Tech", items: ["Shipped mobile and web apps to Play Store and App Store: commerce, education, delivery, tasks, internal ops.", "Payments (Floosi, MyFatoorah, Stripe), maps, cloud, push, REST.", "Requirements, planning, reviews, and manual QA before and after release."] },
