@@ -10,7 +10,7 @@ const I18N = {
     stat_apps: "Shipped apps & tools", stat_years: "Years of experience", stat_stores: "App stores", stat_teams: "Teams led",
     about_kicker: "01 — About", about_title: "I stay with a product until it is out and working.",
     about_p1: "I work as a mobile developer and a backend developer. What I care about is the link between the two: a clear interface, a stable API, and a release that holds up with real users.",
-    about_p2: "I now work as a full-stack developer at SanaYad Tech. I have published apps on Google Play and the App Store, led delivery at W.erver and Jebly, and built my graduation platform Baladeyate — citizens, field inspectors, and staff in one workflow.",
+    about_p2: "I now work as a full-stack developer at SanaYad Tech, where I build SANAYAD CRM, the SANAYAD AI Analyzer, and SANAYAD Delivery. Before that I published apps on Google Play and the App Store, led delivery at W.erver and Jebly, and built my graduation platform Baladeyate — citizens, field inspectors, and staff in one workflow.",
     about_p3: "I also work with computer vision and document-based AI, and with the delivery side: requirements, code review, Agile planning, and talking to the client. Arabic is excellent. English is good.",
     about_now: "Currently",
     about_now1: "Full-Stack Developer — SanaYad Tech",
@@ -23,7 +23,7 @@ const I18N = {
     ct_kicker: "06 — Contact", ct_title: "If you have a role or a product, write to me.",
     ct_lede: "Open to full-time work, contracts, and product collaborations. I reply in Arabic or English.",
     foot: "Damascus · 2026",
-    all: "All", mobile: "Mobile", backend: "Backend", ai: "AI", tools: "Tools", more: "More apps",
+    all: "All", sanayad: "SanaYad Tech", mobile: "Mobile", backend: "Backend", ai: "AI", tools: "Tools", more: "More apps",
   },
   ar: {
     nav_about: "نبذة", nav_work: "أعمال مميزة", nav_projects: "المشاريع", nav_exp: "الخبرة",
@@ -36,7 +36,7 @@ const I18N = {
     stat_apps: "تطبيقات وأدوات أُطلقت", stat_years: "سنوات خبرة", stat_stores: "متاجر تطبيقات", stat_teams: "فرق قدتها",
     about_kicker: "01 — نبذة", about_title: "أبقى مع المنتج حتى يصدر ويعمل.",
     about_p1: "أعمل كمطور موبايل وكمطور باكند. ما يهمني هو الربط بين الاثنين: واجهة واضحة، واجهة برمجية ثابتة، وإصدار يتحمل استخدام حقيقي.",
-    about_p2: "أعمل حالياً مطور فول ستاك في SanaYad Tech. نشرت تطبيقات على Google Play وApp Store، وقدت فرق التسليم في W.erver وJebly، وبنيت مشروع تخرجي «بلديتي»: منصة تجمع المواطن والمندوب الميداني وموظف البلدية في مسار واحد.",
+    about_p2: "أعمل حالياً مطور فول ستاك في SanaYad Tech، وأبني فيها SANAYAD CRM وSANAYAD AI Analyzer وSANAYAD Delivery. قبل ذلك نشرت تطبيقات على Google Play وApp Store، وقدت فرق التسليم في W.erver وJebly، وبنيت مشروع تخرجي «بلديتي»: منصة تجمع المواطن والمندوب الميداني وموظف البلدية في مسار واحد.",
     about_p3: "أعمل أيضاً على الرؤية الحاسوبية والذكاء الاصطناعي المعتمد على الوثائق، وعلى الجانب الإداري: جمع المتطلبات، مراجعة الكود، التخطيط بأجايل، والتواصل مع العميل. عربيتي ممتازة، وإنجليزيتي جيدة.",
     about_now: "حالياً",
     about_now1: "مطور فول ستاك — SanaYad Tech",
@@ -49,33 +49,60 @@ const I18N = {
     ct_kicker: "06 — تواصل", ct_title: "إذا كان لديك فرصة أو منتج، راسلني.",
     ct_lede: "متاح دوام كامل أو عقد أو تعاون على منتج. أرد بالعربية أو الإنجليزية.",
     foot: "دمشق · 2026",
-    all: "الكل", mobile: "موبايل", backend: "باكند", ai: "ذكاء اصطناعي", tools: "أدوات", more: "تطبيقات ثانية",
+    all: "الكل", sanayad: "SanaYad Tech", mobile: "موبايل", backend: "باكند", ai: "ذكاء اصطناعي", tools: "أدوات", more: "تطبيقات ثانية",
   },
 };
 
 const PROJECTS = [
   {
+    featured: true, cat: "sanayad",
+    en: { no: "01", title: "SANAYAD CRM", role: "SanaYad Tech · Full-stack", blurb: "Multichannel CRM built around WhatsApp. One shared inbox for WhatsApp (official Cloud API and Business app coexistence), Messenger, Instagram, and Telegram, plus contacts, sales pipelines, broadcasts, no-code automations, and an AI agent that answers customers. Multi-tenant accounts with team roles, plans and Stripe billing, and a platform admin panel. Runs on the web, as an installable app with push, and on iOS and Android. One codebase ships two brands: SANAYAD CRM and SANAYAD Tawasul.", tags: ["Next.js", "PostgreSQL", "WhatsApp API", "AI agent"] },
+    ar: { no: "01", title: "SANAYAD CRM", role: "SanaYad Tech · تطوير شامل", blurb: "نظام CRM متعدد القنوات مبني حول واتساب. صندوق وارد مشترك لواتساب (Cloud API الرسمي وربط تطبيق واتساب للأعمال)، وماسنجر وإنستغرام وتيليغرام. فيه جهات اتصال ومراحل بيع ورسائل جماعية وأتمتة بدون كود، ووكيل ذكاء اصطناعي يرد على العملاء. حسابات متعددة الشركات مع أدوار للفريق، وباقات ودفع عبر Stripe، ولوحة إدارة للمنصة. يعمل على الويب وكتطبيق قابل للتثبيت مع إشعارات، وعلى iOS وأندرويد. نفس الكود يخرج علامتين: SANAYAD CRM وSANAYAD Tawasul.", tags: ["Next.js", "PostgreSQL", "واتساب API", "ذكاء اصطناعي"] },
+    links: [{ label: "sanayadtech.com/crm", href: "https://sanayadtech.com/crm/" }],
+  },
+  {
+    featured: true, cat: "sanayad",
+    en: { no: "02", title: "SANAYAD AI Analyzer", role: "SanaYad Tech · Full-stack & AI", blurb: "Watches a sales team's WhatsApp numbers and alerts the manager only when they need to step in: an unanswered lead, a conversation going cold, a promise the company cannot keep, a client moved off the company channel. WhatsApp service, REST and WebSocket API with timer detectors, AI analysis workflows, and an Arabic-first app for web, iOS, and Android. Editable alert rules, a weekly report, and live number status.", tags: ["Mobile", "Backend", "AI", "n8n"] },
+    ar: { no: "02", title: "SANAYAD AI Analyzer", role: "SanaYad Tech · تطوير شامل وذكاء اصطناعي", blurb: "يراقب أرقام واتساب عند فريق المبيعات، وينبّه المدير فقط عندما يلزم تدخله: عميل محتمل بلا رد، محادثة بدأت تبرد، وعد لا تستطيع الشركة الوفاء به، أو عميل يُسحب خارج قناة الشركة. خدمة واتساب، وواجهة REST وWebSocket مع كواشف توقيت، ومسارات تحليل بالذكاء الاصطناعي، وتطبيق بالعربية أولاً للويب وiOS وأندرويد. قواعد تنبيه يعدّلها المدير، وتقرير أسبوعي، وحالة الأرقام لحظياً.", tags: ["موبايل", "باكند", "ذكاء اصطناعي", "n8n"] },
+  },
+  {
+    featured: true, cat: "sanayad",
+    en: { no: "03", title: "SANAYAD Delivery", role: "SanaYad Tech · Full-stack", blurb: "Daily delivery board that replaced a paper sheet for a delivery team in the UAE. Reads Shopify orders strictly read-only and places each one by date, zone, and time window. The team plans, dispatches, and tracks from board, timeline, hour, and calendar views, drags cards to re-time a delivery, and prints drivers' plans. Driver shifts, per-driver reports, roles, and search across every day.", tags: ["Node.js", "React", "Shopify", "Operations"] },
+    ar: { no: "03", title: "SANAYAD Delivery", role: "SanaYad Tech · تطوير شامل", blurb: "لوحة توصيل يومية حلّت محل الورقة عند فريق توصيل في الإمارات. تقرأ طلبات Shopify للقراءة فقط، وتضع كل طلب حسب التاريخ والمنطقة ونافذة الوقت. الفريق يخطط ويوزّع ويتابع من عرض اللوحة والجدول الزمني والساعات والتقويم، ويسحب البطاقة لتغيير موعد التوصيل، ويطبع خطة السائقين. دوام السائقين، وتقارير لكل سائق، وأدوار، وبحث في كل الأيام.", tags: ["Node.js", "React", "Shopify", "عمليات"] },
+  },
+  {
+    featured: true, cat: "mobile",
+    en: { no: "04", title: "KiloGo", role: "Mobile & Backend Developer", blurb: "Fitness coaching app that connects trainees in Syria with independent coaches. A guided workout session races you against your own last performance, set by set. Coaches build programs and meal plans, sell packages, and follow each trainee's logs. Wallet with manual deposits and admin-reviewed payouts, chat, notifications, and support tickets. Arabic first. I work on the app and its Laravel backend.", tags: ["Mobile", "Backend", "Laravel", "Wallet"] },
+    ar: { no: "04", title: "كيلو غو", role: "موبايل وباكند", blurb: "تطبيق تدريب رياضي يربط المتدربين في سوريا بمدربين مستقلين. الجلسة الموجّهة تجعلك تنافس أداءك السابق مجموعة بمجموعة. المدرب يبني البرامج وخطط الوجبات، ويبيع الباقات، ويتابع سجل كل متدرب. محفظة بإيداع يدوي وسحوبات يراجعها الأدمن، ومحادثة وإشعارات وتذاكر دعم. العربية أولاً. أعمل على التطبيق وعلى الباكند المبني بـ Laravel.", tags: ["موبايل", "باكند", "Laravel", "محفظة"] },
+  },
+  {
+    cat: "sanayad",
+    en: { title: "sanayadtech.com", role: "SanaYad Tech · Web", blurb: "The company site in English and Arabic (RTL), built to the SANAYAD brand identity with a small dependency-free page builder. Services, industries, the SANAYAD CRM landing page with a product tour, pricing read live from the CRM, contact, and privacy pages.", tags: ["Web", "Bilingual", "Brand"] },
+    ar: { title: "sanayadtech.com", role: "SanaYad Tech · ويب", blurb: "موقع الشركة بالإنجليزية والعربية، مبني حسب هوية SANAYAD بمولّد صفحات صغير بدون مكتبات. الخدمات والقطاعات، وصفحة SANAYAD CRM مع جولة في المنتج، وأسعار تُقرأ مباشرة من الـ CRM، وصفحات التواصل والخصوصية.", tags: ["ويب", "ثنائي اللغة", "هوية"] },
+    links: [{ label: "sanayadtech.com", href: "https://sanayadtech.com" }],
+  },
+  {
     featured: true, cat: "backend",
-    en: { no: "01", title: "Baladeyate — Smart Urban Services", role: "Graduation project · Full-stack", blurb: "Municipal platform connecting citizens, field inspectors, and staff. Complaints, civic transactions, digital documents with QR, donations, cemetery bookings, field surveys, and real-time notifications. AI recommends; staff decide. Manual QA across all three roles.", tags: ["Mobile", "Backend", "AI", "Manual QA"] },
-    ar: { no: "01", title: "بلديتي — خدمات حضرية ذكية", role: "مشروع تخرج · تطوير شامل", blurb: "منصة بلدية تربط المواطن والمندوب الميداني وموظف الإدارة. فيها شكاوى ومعاملات ووثائق رقمية بـ QR وتبرعات وحجوزات مقابر ومسح ميداني وإشعارات فورية. الذكاء الاصطناعي يقترح، والموظف يقرر. اختبرت المسارات يدوياً للأدوار الثلاثة.", tags: ["موبايل", "باكند", "ذكاء اصطناعي", "اختبار يدوي"] },
+    en: { no: "05", title: "Baladeyate — Smart Urban Services", role: "Graduation project · Full-stack", blurb: "Municipal platform connecting citizens, field inspectors, and staff. Complaints, civic transactions, digital documents with QR, donations, cemetery bookings, field surveys, and real-time notifications. AI recommends; staff decide. Manual QA across all three roles.", tags: ["Mobile", "Backend", "AI", "Manual QA"] },
+    ar: { no: "05", title: "بلديتي — خدمات حضرية ذكية", role: "مشروع تخرج · تطوير شامل", blurb: "منصة بلدية تربط المواطن والمندوب الميداني وموظف الإدارة. فيها شكاوى ومعاملات ووثائق رقمية بـ QR وتبرعات وحجوزات مقابر ومسح ميداني وإشعارات فورية. الذكاء الاصطناعي يقترح، والموظف يقرر. اختبرت المسارات يدوياً للأدوار الثلاثة.", tags: ["موبايل", "باكند", "ذكاء اصطناعي", "اختبار يدوي"] },
     links: [{ label: "GitHub", href: "https://github.com/waledo321/urban-services-api" }],
   },
   {
     featured: true, cat: "ai",
-    en: { no: "02", title: "Smart Health Consultant", role: "AI & Backend Developer", blurb: "Multimodal medical assistant: pneumonia screening from chest X-rays plus grounded medical answers. Vision pipeline, retrieval-based generation, backend microservices, and a bilingual Telegram interface.", tags: ["Computer Vision", "RAG", "Backend"] },
-    ar: { no: "02", title: "المستشار الصحي الذكي", role: "ذكاء اصطناعي وباكند", blurb: "مساعد طبي يفحص التهاب الرئة من صور الأشعة الصدرية، ويرد على أسئلة طبية اعتماداً على مصادر. مسار رؤية حاسوبية، توليد مبني على وثائق، خدمات خلفية، وواجهة تيليغرام بالعربية والإنجليزية.", tags: ["رؤية حاسوبية", "RAG", "باكند"] },
+    en: { no: "06", title: "Smart Health Consultant", role: "AI & Backend Developer", blurb: "Multimodal medical assistant: pneumonia screening from chest X-rays plus grounded medical answers. Vision pipeline, retrieval-based generation, backend microservices, and a bilingual Telegram interface.", tags: ["Computer Vision", "RAG", "Backend"] },
+    ar: { no: "06", title: "المستشار الصحي الذكي", role: "ذكاء اصطناعي وباكند", blurb: "مساعد طبي يفحص التهاب الرئة من صور الأشعة الصدرية، ويرد على أسئلة طبية اعتماداً على مصادر. مسار رؤية حاسوبية، توليد مبني على وثائق، خدمات خلفية، وواجهة تيليغرام بالعربية والإنجليزية.", tags: ["رؤية حاسوبية", "RAG", "باكند"] },
     links: [{ label: "GitHub", href: "https://github.com/waledo321/Smart-Health-Consultant.git" }],
   },
   {
-    featured: true, cat: "mobile",
-    en: { no: "03", title: "Face Recognition Attendance", role: "Full-stack Developer", blurb: "Mobile capture for student enrollment and live attendance, with a backend for records, biometric encodings, and logs. Validation stops duplicate IDs and redundant faces.", tags: ["Mobile", "Backend", "Computer Vision"] },
-    ar: { no: "03", title: "حضور بالتعرف على الوجه", role: "تطوير شامل", blurb: "تطبيق موبايل لتسجيل الطلاب وأخذ الحضور من الكاميرا، مع سيرفر للسجلات والترميز الحيوي. النظام يمنع تكرار الرقم الجامعي والوجه نفسه.", tags: ["موبايل", "باكند", "رؤية حاسوبية"] },
+    cat: "mobile",
+    en: { title: "Face Recognition Attendance", role: "Full-stack Developer", blurb: "Mobile capture for student enrollment and live attendance, with a backend for records, biometric encodings, and logs. Validation stops duplicate IDs and redundant faces.", tags: ["Mobile", "Backend", "Computer Vision"] },
+    ar: { title: "حضور بالتعرف على الوجه", role: "تطوير شامل", blurb: "تطبيق موبايل لتسجيل الطلاب وأخذ الحضور من الكاميرا، مع سيرفر للسجلات والترميز الحيوي. النظام يمنع تكرار الرقم الجامعي والوجه نفسه.", tags: ["موبايل", "باكند", "رؤية حاسوبية"] },
     links: [{ label: "GitHub", href: "https://github.com/waledo321/FaceRecognitionAttendance.git" }],
   },
   {
-    featured: true, cat: "mobile",
-    en: { no: "04", title: "HAL Platform", role: "Mobile Developer", blurb: "Community app for local services, products, and opportunities: authentication, posts, listings, real-time data, and deep linking. Live on Google Play.", tags: ["Mobile", "Deep linking"] },
-    ar: { no: "04", title: "منصة هال", role: "مطور موبايل", blurb: "تطبيق مجتمعي للخدمات والمنتجات والفرص المحلية. فيه تسجيل ومنشورات وإعلانات وبيانات لحظية وروابط عميقة. موجود على Google Play.", tags: ["موبايل", "روابط عميقة"] },
+    cat: "mobile",
+    en: { title: "HAL Platform", role: "Mobile Developer", blurb: "Community app for local services, products, and opportunities: authentication, posts, listings, real-time data, and deep linking. Live on Google Play.", tags: ["Mobile", "Deep linking"] },
+    ar: { title: "منصة هال", role: "مطور موبايل", blurb: "تطبيق مجتمعي للخدمات والمنتجات والفرص المحلية. فيه تسجيل ومنشورات وإعلانات وبيانات لحظية وروابط عميقة. موجود على Google Play.", tags: ["موبايل", "روابط عميقة"] },
     links: [{ label: "Play Store", href: "https://play.google.com/store/apps/details?id=com.halplatform1.app&hl=ar" }],
   },
   {
@@ -148,8 +175,8 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
-    en: { when: "09/2026 — Present", title: "Full-Stack Developer — SanaYad Tech", items: ["Develop and maintain full-stack business applications across backend, frontend, APIs, databases, and system architecture.", "Build backend services and REST APIs with Node.js and Express.js, Vanilla JavaScript, and SQLite in a modular monolith.", "Improve operational workflows for task assignment, dispatching, scheduling, deliveries, and staff management.", "Work with Next.js, React, TypeScript, PostgreSQL, authentication, RBAC, and Row-Level Security.", "Contribute to WhatsApp Business Platform integrations, including Meta APIs, webhooks, and customer onboarding."] },
-    ar: { when: "09/2026 — الآن", title: "مطور فول ستاك — SanaYad Tech", items: ["أطور وأصون تطبيقات أعمال كاملة: باكند وواجهة وواجهات برمجية وقواعد بيانات ومعمارية النظام.", "أبني خدمات خلفية وواجهات REST بـ Node.js وExpress.js وجافاسكربت وSQLite ضمن معمارية modular monolith.", "أحسّن مسارات العمل: توزيع مهام، إرسال، جدولة، توصيل، وإدارة موظفين.", "أعمل على Next.js وReact وTypeScript وPostgreSQL والمصادقة وRBAC وRow-Level Security.", "أساهم في ربط WhatsApp Business: واجهات Meta والويب هوك واستقبال العملاء."] },
+    en: { when: "09/2026 — Present", title: "Full-Stack Developer — SanaYad Tech", items: ["Build SANAYAD CRM: a multi-tenant, multichannel inbox for WhatsApp, Messenger, Instagram, and Telegram, with pipelines, broadcasts, automations, an AI agent, plans, and Stripe billing (Next.js, TypeScript, PostgreSQL).", "Took the CRM through Meta's WhatsApp Business Platform: Embedded Signup, Cloud API and Business app coexistence, webhooks, templates, and App Review; shipped it to the web, iOS (TestFlight), and Android.", "Built SANAYAD AI Analyzer: WhatsApp monitoring for sales managers, with a WhatsApp service, a REST and WebSocket API, AI workflows in n8n, and an Arabic-first mobile app.", "Built SANAYAD Delivery: a Shopify-fed delivery planning and dispatch board in Node.js and React for a delivery team in the UAE.", "Rebuilt sanayadtech.com in English and Arabic to the SANAYAD brand identity, with the CRM landing and pricing pages."] },
+    ar: { when: "09/2026 — الآن", title: "مطور فول ستاك — SanaYad Tech", items: ["أبني SANAYAD CRM: صندوق وارد متعدد القنوات ومتعدد الشركات لواتساب وماسنجر وإنستغرام وتيليغرام، مع مراحل البيع والرسائل الجماعية والأتمتة ووكيل ذكاء اصطناعي والباقات والدفع عبر Stripe (Next.js وTypeScript وPostgreSQL).", "أوصلت الـ CRM إلى منصة واتساب للأعمال من ميتا: التسجيل المضمّن، وCloud API وربط تطبيق واتساب للأعمال، والويب هوك، والقوالب، ومراجعة التطبيق. ونشرته على الويب وiOS (TestFlight) وأندرويد.", "بنيت SANAYAD AI Analyzer: مراقبة واتساب لمدراء المبيعات، فيها خدمة واتساب وواجهة REST وWebSocket ومسارات ذكاء اصطناعي في n8n وتطبيق موبايل بالعربية أولاً.", "بنيت SANAYAD Delivery: لوحة تخطيط وتوزيع للتوصيل تقرأ من Shopify، بـ Node.js وReact، لفريق توصيل في الإمارات.", "أعدت بناء sanayadtech.com بالإنجليزية والعربية حسب هوية SANAYAD، مع صفحة الـ CRM وصفحة الأسعار."] },
   },
   {
     en: { when: "05/2026 — 08/2026", title: "Team Leader — Jebly", items: ["Organized tasks across the software team and kept the schedule real.", "Coordinated developers and designers.", "Supervised development, wrote code, and reviewed it."] },
@@ -179,11 +206,11 @@ const EXPERIENCE = [
 
 const SKILLS = [
   { en: { t: "Mobile", d: "Cross-platform apps, responsive UI, state management, clean architecture, deep linking, Android & iOS deployment." }, ar: { t: "موبايل", d: "تطبيقات على أكثر من منصة، واجهات متجاوبة، إدارة حالة، معمارية نظيفة، روابط عميقة، نشر أندرويد وiOS." } },
-  { en: { t: "Backend", d: "REST APIs, authentication, roles, databases, files, notifications, staff dashboards." }, ar: { t: "باكند", d: "واجهات REST، مصادقة، أدوار، قواعد بيانات، ملفات، إشعارات، لوحات موظفين." } },
+  { en: { t: "Backend", d: "Node.js, Next.js, TypeScript, PostgreSQL, Laravel. REST and WebSocket APIs, authentication, roles and RBAC, multi-tenant data, webhooks, background workers, staff dashboards." }, ar: { t: "باكند", d: "Node.js وNext.js وTypeScript وPostgreSQL وLaravel. واجهات REST وWebSocket، مصادقة، أدوار وصلاحيات، بيانات متعددة الشركات، ويب هوك، مهام خلفية، لوحات موظفين." } },
   { en: { t: "Quality", d: "Manual QA, debugging, code review, requirement analysis, post-release care." }, ar: { t: "جودة", d: "اختبار يدوي، تتبع أعطال، مراجعة كود، تحليل متطلبات، متابعة بعد الإطلاق." } },
   { en: { t: "Leadership", d: "Team lead, mentoring, Agile / Jira, plan-driven scoping, client delivery." }, ar: { t: "قيادة", d: "قيادة فريق، توجيه، أجايل وJira، تخطيط واضح، تسليم للعميل." } },
-  { en: { t: "AI", d: "Computer vision, CNNs, RAG, local and cloud language models, bilingual assistants." }, ar: { t: "ذكاء اصطناعي", d: "رؤية حاسوبية، شبكات التفافية، RAG، نماذج لغة، مساعدات بالعربية والإنجليزية." } },
-  { en: { t: "More", d: "Maps, payments, NFC, push, cloud, Python, SQL, HTML/CSS/JS, Java, Arduino." }, ar: { t: "المزيد", d: "خرائط، دفع، NFC، إشعارات، سحابة، بايثون، SQL، ويب، جافا، أردوينو." } },
+  { en: { t: "AI", d: "Computer vision, CNNs, RAG, AI agents that answer customers, conversation analysis, n8n workflows, bilingual assistants." }, ar: { t: "ذكاء اصطناعي", d: "رؤية حاسوبية، شبكات التفافية، RAG، وكلاء ذكاء اصطناعي يردون على العملاء، تحليل المحادثات، مسارات n8n، مساعدات بالعربية والإنجليزية." } },
+  { en: { t: "More", d: "WhatsApp Business Platform, Meta APIs, Stripe, Shopify, maps, payments, NFC, push, cloud, Python, SQL, HTML/CSS/JS, Java, Arduino." }, ar: { t: "المزيد", d: "منصة واتساب للأعمال، واجهات ميتا، Stripe، Shopify، خرائط، دفع، NFC، إشعارات، سحابة، بايثون، SQL، ويب، جافا، أردوينو." } },
 ];
 
 let lang = localStorage.getItem("wa-lang") || "en";
@@ -231,6 +258,7 @@ function render() {
 
   const cats = [
     ["all", t("all")],
+    ["sanayad", t("sanayad")],
     ["mobile", t("mobile")],
     ["backend", t("backend")],
     ["ai", t("ai")],
