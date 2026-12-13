@@ -71,15 +71,10 @@ const PROJECTS = [
     ar: { no: "03", title: "SANAYAD Delivery", role: "SanaYad Tech · تطوير شامل", blurb: "لوحة توصيل يومية حلّت محل الورقة عند فريق توصيل في الإمارات. تقرأ طلبات Shopify للقراءة فقط، وتضع كل طلب حسب التاريخ والمنطقة ونافذة الوقت. الفريق يخطط ويوزّع ويتابع من عرض اللوحة والجدول الزمني والساعات والتقويم، ويسحب البطاقة لتغيير موعد التوصيل، ويطبع خطة السائقين. دوام السائقين، وتقارير لكل سائق، وأدوار، وبحث في كل الأيام.", tags: ["Node.js", "React", "Shopify", "عمليات"] },
   },
   {
-    featured: true, cat: "mobile",
-    en: { no: "04", title: "KiloGo", role: "Mobile & Backend Developer", blurb: "Fitness coaching app that connects trainees in Syria with independent coaches. A guided workout session races you against your own last performance, set by set. Coaches build programs and meal plans, sell packages, and follow each trainee's logs. Wallet with manual deposits and admin-reviewed payouts, chat, notifications, and support tickets. Arabic first. I work on the app and its Laravel backend.", tags: ["Mobile", "Backend", "Laravel", "Wallet"] },
-    ar: { no: "04", title: "كيلو غو", role: "موبايل وباكند", blurb: "تطبيق تدريب رياضي يربط المتدربين في سوريا بمدربين مستقلين. الجلسة الموجّهة تجعلك تنافس أداءك السابق مجموعة بمجموعة. المدرب يبني البرامج وخطط الوجبات، ويبيع الباقات، ويتابع سجل كل متدرب. محفظة بإيداع يدوي وسحوبات يراجعها الأدمن، ومحادثة وإشعارات وتذاكر دعم. العربية أولاً. أعمل على التطبيق وعلى الباكند المبني بـ Laravel.", tags: ["موبايل", "باكند", "Laravel", "محفظة"] },
-  },
-  {
-    cat: "sanayad",
-    en: { title: "sanayadtech.com", role: "SanaYad Tech · Web", blurb: "The company site in English and Arabic (RTL), built to the SANAYAD brand identity with a small dependency-free page builder. Services, industries, the SANAYAD CRM landing page with a product tour, pricing read live from the CRM, contact, and privacy pages.", tags: ["Web", "Bilingual", "Brand"] },
-    ar: { title: "sanayadtech.com", role: "SanaYad Tech · ويب", blurb: "موقع الشركة بالإنجليزية والعربية، مبني حسب هوية SANAYAD بمولّد صفحات صغير بدون مكتبات. الخدمات والقطاعات، وصفحة SANAYAD CRM مع جولة في المنتج، وأسعار تُقرأ مباشرة من الـ CRM، وصفحات التواصل والخصوصية.", tags: ["ويب", "ثنائي اللغة", "هوية"] },
-    links: [{ label: "sanayadtech.com", href: "https://sanayadtech.com" }],
+    featured: true, cat: "ai",
+    en: { no: "04", title: "Face Recognition Attendance", role: "Full-stack Developer", blurb: "Mobile capture for student enrollment and live attendance, with a backend for records, biometric encodings, and logs. Validation stops duplicate IDs and redundant faces.", tags: ["Mobile", "Backend", "Computer Vision"] },
+    ar: { no: "04", title: "حضور بالتعرف على الوجه", role: "تطوير شامل", blurb: "تطبيق موبايل لتسجيل الطلاب وأخذ الحضور من الكاميرا، مع سيرفر للسجلات والترميز الحيوي. النظام يمنع تكرار الرقم الجامعي والوجه نفسه.", tags: ["موبايل", "باكند", "رؤية حاسوبية"] },
+    links: [{ label: "GitHub", href: "https://github.com/waledo321/FaceRecognitionAttendance.git" }],
   },
   {
     featured: true, cat: "backend",
@@ -92,12 +87,6 @@ const PROJECTS = [
     en: { no: "06", title: "Smart Health Consultant", role: "AI & Backend Developer", blurb: "Multimodal medical assistant: pneumonia screening from chest X-rays plus grounded medical answers. Vision pipeline, retrieval-based generation, backend microservices, and a bilingual Telegram interface.", tags: ["Computer Vision", "RAG", "Backend"] },
     ar: { no: "06", title: "المستشار الصحي الذكي", role: "ذكاء اصطناعي وباكند", blurb: "مساعد طبي يفحص التهاب الرئة من صور الأشعة الصدرية، ويرد على أسئلة طبية اعتماداً على مصادر. مسار رؤية حاسوبية، توليد مبني على وثائق، خدمات خلفية، وواجهة تيليغرام بالعربية والإنجليزية.", tags: ["رؤية حاسوبية", "RAG", "باكند"] },
     links: [{ label: "GitHub", href: "https://github.com/waledo321/Smart-Health-Consultant.git" }],
-  },
-  {
-    cat: "mobile",
-    en: { title: "Face Recognition Attendance", role: "Full-stack Developer", blurb: "Mobile capture for student enrollment and live attendance, with a backend for records, biometric encodings, and logs. Validation stops duplicate IDs and redundant faces.", tags: ["Mobile", "Backend", "Computer Vision"] },
-    ar: { title: "حضور بالتعرف على الوجه", role: "تطوير شامل", blurb: "تطبيق موبايل لتسجيل الطلاب وأخذ الحضور من الكاميرا، مع سيرفر للسجلات والترميز الحيوي. النظام يمنع تكرار الرقم الجامعي والوجه نفسه.", tags: ["موبايل", "باكند", "رؤية حاسوبية"] },
-    links: [{ label: "GitHub", href: "https://github.com/waledo321/FaceRecognitionAttendance.git" }],
   },
   {
     cat: "mobile",
@@ -175,8 +164,8 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
-    en: { when: "09/2026 — Present", title: "Full-Stack Developer — SanaYad Tech", items: ["Build SANAYAD CRM: a multi-tenant, multichannel inbox for WhatsApp, Messenger, Instagram, and Telegram, with pipelines, broadcasts, automations, an AI agent, plans, and Stripe billing (Next.js, TypeScript, PostgreSQL).", "Took the CRM through Meta's WhatsApp Business Platform: Embedded Signup, Cloud API and Business app coexistence, webhooks, templates, and App Review; shipped it to the web, iOS (TestFlight), and Android.", "Built SANAYAD AI Analyzer: WhatsApp monitoring for sales managers, with a WhatsApp service, a REST and WebSocket API, AI workflows in n8n, and an Arabic-first mobile app.", "Built SANAYAD Delivery: a Shopify-fed delivery planning and dispatch board in Node.js and React for a delivery team in the UAE.", "Rebuilt sanayadtech.com in English and Arabic to the SANAYAD brand identity, with the CRM landing and pricing pages."] },
-    ar: { when: "09/2026 — الآن", title: "مطور فول ستاك — SanaYad Tech", items: ["أبني SANAYAD CRM: صندوق وارد متعدد القنوات ومتعدد الشركات لواتساب وماسنجر وإنستغرام وتيليغرام، مع مراحل البيع والرسائل الجماعية والأتمتة ووكيل ذكاء اصطناعي والباقات والدفع عبر Stripe (Next.js وTypeScript وPostgreSQL).", "أوصلت الـ CRM إلى منصة واتساب للأعمال من ميتا: التسجيل المضمّن، وCloud API وربط تطبيق واتساب للأعمال، والويب هوك، والقوالب، ومراجعة التطبيق. ونشرته على الويب وiOS (TestFlight) وأندرويد.", "بنيت SANAYAD AI Analyzer: مراقبة واتساب لمدراء المبيعات، فيها خدمة واتساب وواجهة REST وWebSocket ومسارات ذكاء اصطناعي في n8n وتطبيق موبايل بالعربية أولاً.", "بنيت SANAYAD Delivery: لوحة تخطيط وتوزيع للتوصيل تقرأ من Shopify، بـ Node.js وReact، لفريق توصيل في الإمارات.", "أعدت بناء sanayadtech.com بالإنجليزية والعربية حسب هوية SANAYAD، مع صفحة الـ CRM وصفحة الأسعار."] },
+    en: { when: "09/2026 — Present", title: "Full-Stack Developer — SanaYad Tech", items: ["Build SANAYAD CRM: a multi-tenant, multichannel inbox for WhatsApp, Messenger, Instagram, and Telegram, with pipelines, broadcasts, automations, an AI agent, plans, and Stripe billing (Next.js, TypeScript, PostgreSQL).", "Took the CRM through Meta's WhatsApp Business Platform: Embedded Signup, Cloud API and Business app coexistence, webhooks, templates, and App Review; shipped it to the web, iOS (TestFlight), and Android.", "Built SANAYAD AI Analyzer: WhatsApp monitoring for sales managers, with a WhatsApp service, a REST and WebSocket API, AI workflows in n8n, and an Arabic-first mobile app.", "Built SANAYAD Delivery: a Shopify-fed delivery planning and dispatch board in Node.js and React for a delivery team in the UAE."] },
+    ar: { when: "09/2026 — الآن", title: "مطور فول ستاك — SanaYad Tech", items: ["أبني SANAYAD CRM: صندوق وارد متعدد القنوات ومتعدد الشركات لواتساب وماسنجر وإنستغرام وتيليغرام، مع مراحل البيع والرسائل الجماعية والأتمتة ووكيل ذكاء اصطناعي والباقات والدفع عبر Stripe (Next.js وTypeScript وPostgreSQL).", "أوصلت الـ CRM إلى منصة واتساب للأعمال من ميتا: التسجيل المضمّن، وCloud API وربط تطبيق واتساب للأعمال، والويب هوك، والقوالب، ومراجعة التطبيق. ونشرته على الويب وiOS (TestFlight) وأندرويد.", "بنيت SANAYAD AI Analyzer: مراقبة واتساب لمدراء المبيعات، فيها خدمة واتساب وواجهة REST وWebSocket ومسارات ذكاء اصطناعي في n8n وتطبيق موبايل بالعربية أولاً.", "بنيت SANAYAD Delivery: لوحة تخطيط وتوزيع للتوصيل تقرأ من Shopify، بـ Node.js وReact، لفريق توصيل في الإمارات."] },
   },
   {
     en: { when: "05/2026 — 08/2026", title: "Team Leader — Jebly", items: ["Organized tasks across the software team and kept the schedule real.", "Coordinated developers and designers.", "Supervised development, wrote code, and reviewed it."] },
